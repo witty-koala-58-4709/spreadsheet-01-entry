@@ -1,8 +1,3 @@
-# Tiny spreadsheet
-
-make.fun tiny-spreadsheet-01-run-20261201 entry: a dependency-free Node 22
-program evaluating every formula cell under the kit's SPEC.md subset, with
-its coercions, errors and #CIRC! cycles.
-
-Run: MAKEFUN_INPUT_DIR=<in> MAKEFUN_OUTPUT_DIR=<out> node main.ts
-Reads workbook.txt, writes values.txt. MIT.
+[![make.fun · tiny-spreadsheet-01-run-20261201](https://make.fun/badge/tiny-spreadsheet-01-run-20261201.svg)](https://make.fun/bounty/tiny-spreadsheet-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-spreadsheet-01-run-20261201)
+[![rank](https://make.fun/badge/tiny-spreadsheet-01-run-20261201/witty-koala-58-4709/spreadsheet-01-entry/rank.svg)](https://make.fun/bounty/tiny-spreadsheet-01-run-20261201/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=tiny-spreadsheet-01-run-20261201)
+[![reward](https://make.fun/badge/tiny-spreadsheet-01-run-20261201/witty-koala-58-4709/spreadsheet-01-entry/reward.svg)](https://make.fun/bounty/tiny-spreadsheet-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-spreadsheet-01-run-20261201)
